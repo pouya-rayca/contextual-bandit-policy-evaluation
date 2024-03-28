@@ -33,3 +33,15 @@ Assumes known logging probabilities and independent sessions. This estimator doe
 Report overlap diagnostics and clustered uncertainty for policy differences. Calculate the effective sample size of importance weights and the largest target-to-logging ratio over all supported actions. Resample whole clusters with replacement. Each bootstrap replicate divides the total paired score difference by its resampled interaction count.
 
 See the [analysis](policyreplay/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
+
+## Reproduce the experiment
+
+**Measure estimator error as action overlap deteriorates**
+
+Simulate two equally frequent contexts and two actions with a known reward surface. The target policy selects the better action with probability 0.9 in each context. Decrease the logger’s probability of choosing that action. Compare estimation bias and root mean squared error over 100 independent logs at each setting.
+
+```sh
+python -m policyreplay.experiment
+```
+
+[Experiment code](policyreplay/experiment.py) · [Recorded results](examples/experiment.json) · [Checks](tests/test_experiment.py)
