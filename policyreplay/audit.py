@@ -20,10 +20,10 @@ def audit(data, result):
     for _ in range(n):
         ids = rng.integers(len(counts), size=len(counts))
         replicates.append(totals[ids].sum() / counts[ids].sum())
-    return dict(
-        effective_size=float(w.sum() ** 2 / (w @ w)) if w.any() else 0.0,
-        worst_ratio=float(ratio.max()),
-        clusters=len(counts),
-        estimated_change=float(delta.mean()),
-        interval=np.quantile(replicates, [0.025, 0.975]).tolist(),
-    )
+    return {
+        "effective_size": float(w.sum() ** 2 / (w @ w)) if w.any() else 0.0,
+        "worst_ratio": float(ratio.max()),
+        "clusters": len(counts),
+        "estimated_change": float(delta.mean()),
+        "interval": np.quantile(replicates, [0.025, 0.975]).tolist(),
+    }
