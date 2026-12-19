@@ -4,19 +4,19 @@ from policyreplay.model import analyze
 
 
 def sample():
-    return dict(
-        log=[
-            dict(
-                cluster=i // 2,
-                action=i % 2,
-                context=[1],
-                logging=[0.5, 0.5],
-                target=[0.25, 0.75],
-                reward=i % 2,
-            )
+    return {
+        "log": [
+            {
+                "cluster": i // 2,
+                "action": i % 2,
+                "context": [1],
+                "logging": [0.5, 0.5],
+                "target": [0.25, 0.75],
+                "reward": i % 2,
+            }
             for i in range(8)
         ]
-    )
+    }
 
 
 def test_known_rewards():
@@ -28,10 +28,10 @@ def test_known_rewards():
 @pytest.mark.parametrize(
     "bad",
     [
-        dict(action=2),
-        dict(logging=[1, 0]),
-        dict(target=[0.1, 0.1]),
-        dict(reward=float("nan")),
+        {"action": 2},
+        {"logging": [1, 0]},
+        {"target": [0.1, 0.1]},
+        {"reward": float("nan")},
     ],
 )
 def test_bad_row(bad):

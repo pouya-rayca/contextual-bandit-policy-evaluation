@@ -68,12 +68,12 @@ def analyze(data):
     w = target[ix] / log[ix]
     baseline = (target * q).sum(1)
     score = baseline + w * (y - q[ix])
-    return dict(
-        observed=float(y.mean()),
-        direct=float(baseline.mean()),
-        ips=float(w @ y / len(y)),
-        snips=float(w @ y / w.sum()) if w.sum() > 0 else None,
-        doubly_robust=float(score.mean()),
-        scores=score.tolist(),
-        weights=w.tolist(),
-    )
+    return {
+        "observed": float(y.mean()),
+        "direct": float(baseline.mean()),
+        "ips": float(w @ y / len(y)),
+        "snips": float(w @ y / w.sum()) if w.sum() > 0 else None,
+        "doubly_robust": float(score.mean()),
+        "scores": score.tolist(),
+        "weights": w.tolist(),
+    }
