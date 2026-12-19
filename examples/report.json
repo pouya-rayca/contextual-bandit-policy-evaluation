@@ -1,4 +1,14 @@
 {
+  "audit": {
+    "clusters": 8,
+    "effective_size": 12.451361867704279,
+    "estimated_change": 0.06250000000000003,
+    "interval": [
+      -0.13749999999999998,
+      0.21250000000000005
+    ],
+    "worst_ratio": 1.6
+  },
   "direct": 0.5052415458937198,
   "doubly_robust": 0.5625,
   "ips": 0.5625,

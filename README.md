@@ -1,29 +1,53 @@
-# Policy Replay
+# Off-policy evaluation of contextual decisions from logged actions
 
-Evaluate contextual bandit policies from logged propensities with cross-fitted reward models.
+A new policy frequently picks an action the logger rarely tried. Even when every action has support, the estimate can depend on a handful of observations. This implementation reports that dependence alongside the estimated value.
 
-## Research question
+Evaluate contextual bandit policies from logged propensities with cross-fitted reward models. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
 
-How would a different action distribution change expected reward? Use per-action ridge regressions trained outside each session fold. The doubly robust estimate adds an importance-weighted reward residual to the model’s expectation under the target distribution. Compare with direct, inverse propensity and self-normalized estimates on the same interactions.
+```mermaid
+flowchart LR
+    A["Context and propensities"]
+    B["Session folds"]
+    C["Action reward models"]
+    D["Weighted corrections"]
+    E["Cluster bootstrap"]
+    A --> B --> C --> D --> E
+```
 
-## Run an experiment
+## Run the study
 
-Use Python 3.11 or 3.12. The example runs locally without API keys or a network connection after installation.
+Use Python 3.11 or 3.12 from the repository root.
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[test]'
+python -m pip install -e '.[test,service]'
 policy-replay examples/input.json
+python -m policyreplay.experiment
 python -m pytest -q
 ```
 
-[Input fixture](examples/input.json) · [Example output](examples/report.json) · [Implementation](policyreplay/model.py)
+The first command after installation reads [this input](examples/input.json) and writes a JSON report to standard output. The second runs the [controlled study](policyreplay/experiment.py). Compare your output with the [reference report](examples/report.json) and [recorded experiment](examples/experiment.json). Minor floating-point differences can occur across numerical libraries.
 
-## Data and interpretation
+## What to look for
 
-One row represents one contextual bandit decision. Provide both complete action distributions in the same order, a zero-based sampled action, a scalar reward, numeric context and a session cluster. Folds partition clusters in first-appearance order. Every training fold must contain every action. Overlap is checked per context.
+Compares four estimators against a known target policy value of 0.74 at three levels of action overlap.
 
-## Scope
+Check the worst ratio across all actions before examining realized effective size. A dangerous action may never appear in the sampled decisions. The prediction model sees no training examples from the held-out session. Cluster resampling retains all rows from each selected session.
+
+## Read the implementation
+
+| Question | Start here |
+| --- | --- |
+| Which assumptions drive the result? | [Derivation, worked example and failure modes](docs/methods.md) |
+| What does the estimator actually compute? | [Core implementation](policyreplay/model.py) and [audit](policyreplay/audit.py) |
+| Which checks are independent? | [Verification protocol](docs/verification.md) and [Rust computation](native/check.rs) |
+| How are runs stored and compared? | [Architecture and transaction model](docs/architecture.md) |
+| How do I replay a batch? | [Operator guide](docs/operations.md) |
+| How do I challenge the assumptions? | [Tests](tests) and [experiment design](docs/experiment.md) |
+
+## Scope and provenance
 
 Assumes known logging probabilities and independent sessions. This estimator does not model sequential effects. A clustered bootstrap of fixed out-of-fold scores omits variability from refitting the nuisance models. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+This research prototype includes AI-assisted code and documentation. The model, audit, experiment and Rust calculation are specific to this project. The local run service, Go client and Java comparison utility follow a shared implementation across the portfolio so each repository can run independently.
