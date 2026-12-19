@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" aria-labelledby="title description">
+<title id="title">A batch of 300 episodes can carry far less information</title>
+<desc id="description">Median effective sample size drops from 300 to 61.61 and then 8.40 as the logging policy changes.</desc>
+<rect width="960" height="365" rx="16" fill="#0e2531"/>
+<text x="34" y="46" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">A batch of 300 episodes can carry far less information</text>
+<text x="166" y="93" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">Shift   0</text>
+<rect x="52" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="52" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="75" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="75" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="98" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="98" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="121" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="121" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="144" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="144" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="167" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="167" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="190" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="190" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="213" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="213" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="236" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="236" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="259" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="259" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="52" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="52" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="75" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="75" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="98" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="98" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="121" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="121" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="144" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="144" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="167" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="167" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="190" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="190" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="213" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="213" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="236" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="236" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="259" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="259" y="140" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="52" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="52" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="75" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="75" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="98" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="98" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="121" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="121" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="144" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="144" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="167" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="167" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="190" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="190" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="213" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="213" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="236" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="236" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="259" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="259" y="164" width="19" height="19" rx="2" fill="#55deca"/>
+<text x="166" y="230" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">300</text>
+<text x="166" y="268" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">96.0% interval coverage</text>
+<text x="476" y="93" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">Shift   0.6</text>
+<rect x="362" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="362" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="385" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="385" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="408" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="408" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="431" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="431" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="454" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="454" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="477" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="477" y="116" width="19" height="19" rx="2" fill="#55deca"/>
+<rect x="500" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="500" y="116" width="3.059" height="19" rx="2" fill="#55deca"/>
+<rect x="523" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="546" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="569" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="362" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="385" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="408" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="431" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="454" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="477" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="500" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="523" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="546" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="569" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="362" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="385" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="408" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="431" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="454" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="477" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="500" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="523" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="546" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="569" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<text x="476" y="230" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">61.61</text>
+<text x="476" y="268" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">92.8% interval coverage</text>
+<text x="786" y="93" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">Shift   1</text>
+<rect x="672" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="672" y="116" width="15.96" height="19" rx="2" fill="#55deca"/>
+<rect x="695" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="718" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="741" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="764" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="787" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="810" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="833" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="856" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="879" y="116" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="672" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="695" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="718" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="741" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="764" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="787" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="810" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="833" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="856" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="879" y="140" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="672" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="695" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="718" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="741" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="764" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="787" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="810" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="833" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="856" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<rect x="879" y="164" width="19" height="19" rx="2" fill="#35455c"/>
+<text x="786" y="230" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">8.4</text>
+<text x="786" y="268" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">82.0% interval coverage</text>
+<line x1="34" y1="311" x2="926" y2="311" stroke="#35455c" stroke-width="1"/>
+<text x="34" y="344" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Median effective sample size   ·   one square represents 10 episodes   ·   250 batches per shift</text>
+</svg>
