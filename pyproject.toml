@@ -17,10 +17,10 @@ test = ["pytest>=8", "httpx2>=2", "fastapi>=0.168", "starlette>=1.11", "sqlalche
 policy-replay = "policyreplay.__main__:main"
 
 [tool.setuptools]
-packages = ["policyreplay"]
+packages = ["policyreplay", "sequential"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "sequential/tests"]
 
 [tool.setuptools.package-data]
 policyreplay = ["schema.sql"]
