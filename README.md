@@ -1,5 +1,7 @@
 # Off-policy evaluation of contextual decisions from logged actions
 
+[![Tracked source bytes by language, including tests](docs/source-bytes.svg)](#implementation-map)
+
 A new policy frequently picks an action the logger rarely tried. Even when every action has support, the estimate can depend on a handful of observations. This implementation reports that dependence alongside the estimated value.
 
 Evaluate contextual bandit policies from logged propensities with cross-fitted reward models. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
@@ -18,7 +20,7 @@ flowchart LR
 
 **[How much policy value is hidden by clipping?](docs/advanced-engine.md)**
 
-The [Go sensitivity analysis](../engines/main.go) uses the complete action distributions to separate unsupported target mass from the mass removed by clipping. It also recomputes the estimate after deleting each session and reports the most influential deletion.
+The [Go sensitivity analysis](engines/main.go) uses the complete action distributions to separate unsupported target mass from the mass removed by clipping. It also recomputes the estimate after deleting each session and reports the most influential deletion.
 
 ```sh
 go run ./engines < examples/input.json
@@ -27,6 +29,8 @@ go run ./engines < examples/input.json
 [Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Implementation map
+
+The chart counts bytes in tracked source and test files by extension. It excludes data, documentation, lockfiles and workflow configuration. Rebuild it from the repository root with `python scripts/source_bytes.py` after staging new files. GitHub Linguist uses its own classification rules.
 
 | Language | Module | Responsibility |
 | --- | --- | --- |
