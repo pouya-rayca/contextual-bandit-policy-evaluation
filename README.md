@@ -27,3 +27,9 @@ One row represents one contextual bandit decision. Provide both complete action 
 ## Scope
 
 Assumes known logging probabilities and independent sessions. This estimator does not model sequential effects. A clustered bootstrap of fixed out-of-fold scores omits variability from refitting the nuisance models. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+## Validation study
+
+Report overlap diagnostics and clustered uncertainty for policy differences. Calculate the effective sample size of importance weights and the largest target-to-logging ratio over all supported actions. Resample whole clusters with replacement. Each bootstrap replicate divides the total paired score difference by its resampled interaction count.
+
+See the [analysis](policyreplay/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
