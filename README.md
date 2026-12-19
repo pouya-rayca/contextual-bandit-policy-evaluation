@@ -14,6 +14,18 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Additional analysis
+
+**[How much policy value is hidden by clipping?](docs/advanced-engine.md)**
+
+The [Go sensitivity analysis](../engines/main.go) uses the complete action distributions to separate unsupported target mass from the mass removed by clipping. It also recomputes the estimate after deleting each session and reports the most influential deletion.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
+
 ## Implementation map
 
 | Language | Module | Responsibility |

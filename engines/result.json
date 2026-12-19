@@ -1,0 +1,96 @@
+{
+  "decisions": 16,
+  "sessions": 8,
+  "sensitivity": [
+    {
+      "clip_at": 0.5,
+      "estimate": 0.2375,
+      "self_normalized": 0.5066666666666666,
+      "effective_size": 15.845070422535214,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0.5312499999999999,
+      "bias_adjusted_endpoints": [
+        0.2375,
+        0.7687499999999998
+      ],
+      "cluster_jackknife_se": 0.008183170883849716,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.005357142857142866
+    },
+    {
+      "clip_at": 1,
+      "estimate": 0.4,
+      "self_normalized": 0.5423728813559322,
+      "effective_size": 14.093117408906885,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0.26249999999999996,
+      "bias_adjusted_endpoints": [
+        0.4,
+        0.6625
+      ],
+      "cluster_jackknife_se": 0.049999999999999954,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.028571428571428525
+    },
+    {
+      "clip_at": 2,
+      "estimate": 0.5625,
+      "self_normalized": 0.5625,
+      "effective_size": 12.451361867704279,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0,
+      "bias_adjusted_endpoints": [
+        0.5625,
+        0.5625
+      ],
+      "cluster_jackknife_se": 0.09808432960613887,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.05178571428571421
+    },
+    {
+      "clip_at": 5,
+      "estimate": 0.5625,
+      "self_normalized": 0.5625,
+      "effective_size": 12.451361867704279,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0,
+      "bias_adjusted_endpoints": [
+        0.5625,
+        0.5625
+      ],
+      "cluster_jackknife_se": 0.09808432960613887,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.05178571428571421
+    },
+    {
+      "clip_at": 10,
+      "estimate": 0.5625,
+      "self_normalized": 0.5625,
+      "effective_size": 12.451361867704279,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0,
+      "bias_adjusted_endpoints": [
+        0.5625,
+        0.5625
+      ],
+      "cluster_jackknife_se": 0.09808432960613887,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.05178571428571421
+    },
+    {
+      "clip_at": 100,
+      "estimate": 0.5625,
+      "self_normalized": 0.5625,
+      "effective_size": 12.451361867704279,
+      "unsupported_target_mass": 0,
+      "clipped_target_mass": 0,
+      "bias_adjusted_endpoints": [
+        0.5625,
+        0.5625
+      ],
+      "cluster_jackknife_se": 0.09808432960613887,
+      "most_influential_session": "s2",
+      "largest_leave_out_change": 0.05178571428571421
+    }
+  ]
+}
